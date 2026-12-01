@@ -3,24 +3,27 @@
     "Bielefeld",
     "Bochum",
     "Braunschweig",
+    "Cottbus",
     "Darmstadt",
     "Dresden",
-    "Elversberg",
-    "Fortuna Dusseldorf",
     "Greuther Furth",
     "Hannover",
+    "Heidenheim",
     "Hertha",
     "Kaiserslautern",
     "Karlsruhe",
     "Kiel",
     "Magdeburg",
     "Nurnberg",
-    "Paderborn",
-    "Preußen Münster",
-    "Schalke 04"
+    "Osnabruck",
+    "St Pauli",
+    "Wolfsburg"
   ],
   "n": 18,
-  "source": "last_season",
-  "captured_at": "2026-11-30T16:24:35.776728+00:00",
-  "unknown_vs_universe": []
+  "source": "odds_api",
+  "captured_at": "2026-12-01T23:20:27.463392+00:00",
+  "unknown_vs_universe": [
+    "Cottbus",
+    "Wolfsburg"
+  ]
 }
