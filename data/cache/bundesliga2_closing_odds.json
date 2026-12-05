@@ -1,1 +1,12 @@
-{}
+{
+  "Hannover_vs_Hertha_20261205": {
+    "home": "Hannover",
+    "away": "Hertha",
+    "commence_time": "2026-12-05T19:30:00Z",
+    "snapshot_at": "2026-12-05T19:00:17.703291+00:00",
+    "n_bookies": 0,
+    "closing_home": null,
+    "closing_draw": null,
+    "closing_away": null
+  }
+}
