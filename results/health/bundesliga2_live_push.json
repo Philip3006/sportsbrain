@@ -1,8 +1,8 @@
 {
   "job": "bundesliga2_live_push",
   "status": "error",
-  "last_run_at": "2026-12-05T19:00:33Z",
-  "started_at": "2026-12-05T19:00:33Z",
+  "last_run_at": "2026-12-06T00:48:31Z",
+  "started_at": "2026-12-06T00:48:31Z",
   "duration_s": null,
   "exit_code": 1,
   "error": null,
