@@ -1,8 +1,8 @@
 {
   "job": "bundesliga2_settle",
   "status": "error",
-  "last_run_at": "2026-12-09T04:58:03Z",
-  "started_at": "2026-12-09T04:58:03Z",
+  "last_run_at": "2026-12-12T11:23:17Z",
+  "started_at": "2026-12-12T11:23:17Z",
   "duration_s": null,
   "exit_code": 1,
   "error": null,
