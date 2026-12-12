@@ -1,24 +1,23 @@
 {
   "teams": [
+    "Bielefeld",
     "Bochum",
-    "Braunschweig",
     "Cottbus",
-    "Darmstadt",
     "Dresden",
     "Greuther Furth",
-    "Hannover",
     "Heidenheim",
     "Hertha",
     "Karlsruhe",
     "Kiel",
+    "Magdeburg",
     "Nurnberg",
     "Osnabruck",
     "St Pauli",
     "Wolfsburg"
   ],
-  "n": 15,
+  "n": 14,
   "source": "odds_api",
-  "captured_at": "2026-12-11T21:35:45.716348+00:00",
+  "captured_at": "2026-12-12T20:17:56.492902+00:00",
   "unknown_vs_universe": [
     "Cottbus",
     "Wolfsburg"
