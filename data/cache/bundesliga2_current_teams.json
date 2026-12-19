@@ -3,7 +3,6 @@
     "Bielefeld",
     "Bochum",
     "Braunschweig",
-    "Cottbus",
     "Darmstadt",
     "Dresden",
     "Greuther Furth",
@@ -12,18 +11,14 @@
     "Hertha",
     "Kaiserslautern",
     "Karlsruhe",
-    "Kiel",
     "Magdeburg",
-    "Nurnberg",
-    "Osnabruck",
     "St Pauli",
     "Wolfsburg"
   ],
-  "n": 18,
+  "n": 14,
   "source": "odds_api",
-  "captured_at": "2026-12-18T10:53:44.761606+00:00",
+  "captured_at": "2026-12-19T10:24:57.237685+00:00",
   "unknown_vs_universe": [
-    "Cottbus",
     "Wolfsburg"
   ]
 }
