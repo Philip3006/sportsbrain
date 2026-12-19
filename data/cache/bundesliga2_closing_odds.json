@@ -8,5 +8,15 @@
     "closing_home": null,
     "closing_draw": null,
     "closing_away": null
+  },
+  "Bochum_vs_Magdeburg_20261219": {
+    "home": "Bochum",
+    "away": "Magdeburg",
+    "commence_time": "2026-12-19T19:30:00Z",
+    "snapshot_at": "2026-12-19T21:31:52.008945+00:00",
+    "n_bookies": 0,
+    "closing_home": null,
+    "closing_draw": null,
+    "closing_away": null
   }
 }
