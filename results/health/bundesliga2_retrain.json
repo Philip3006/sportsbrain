@@ -1,8 +1,8 @@
 {
   "job": "bundesliga2_retrain",
   "status": "ok",
-  "last_run_at": "2026-12-20T10:30:54Z",
-  "started_at": "2026-12-20T10:30:54Z",
+  "last_run_at": "2026-12-21T12:30:01Z",
+  "started_at": "2026-12-21T12:30:01Z",
   "duration_s": null,
   "exit_code": 0,
   "error": null,
